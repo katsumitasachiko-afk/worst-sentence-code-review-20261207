@@ -1,0 +1,9 @@
+{
+  "name": "worst-sentence-code-review-20261207",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "22.x"
+  }
+}
